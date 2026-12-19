@@ -1,7 +1,7 @@
 {
-  "build" : 7,
-  "sha256" : "2ce8539512f9f8999c7f2290fac4f20cca1a4c7cc99dd6ddc2c1e1f4862b4190",
-  "signature" : "jA9LTmevrbzvDTaGo86DpmOFc2ZndCQgy8axFLTEZz9jerN3Absfm6qyIeJZ8kgz8G6GZQLjYm6OUOHmO7g0Dg==",
-  "url" : "https://github.com/kuanyliu/mac-apps/releases/download/notch-drop-1.7/Notch-Drop.zip",
-  "version" : "1.7"
+  "build" : 8,
+  "sha256" : "3ae67f833b47a8894caf495109135aced9663aede78294ce74875f6c56eae7fe",
+  "signature" : "vvN/7FZpz6qTx//uTIBtfV5EU0+S2Ef1sfQVcOTjtgaa+0IhNhwPpE04pS6bzFW3es3OJCzV+akCmiwDsGmQDg==",
+  "url" : "https://github.com/kuanyliu/mac-apps/releases/download/notch-drop-1.8/Notch-Drop.zip",
+  "version" : "1.8"
 }
