@@ -1,7 +1,7 @@
 {
-  "build" : 4,
-  "sha256" : "0701b583bc660e573a4b93952a45fd5d5f2ba40e6238613ec428bf0912f35b85",
-  "signature" : "o1lv0SoKsFjACKhDK8sUr0FSqboE+aDOyxMsqQgGKqIsgjOVe6kRyvAPDj9Zydmz6eGSkELgzAoZcn7gIDZPAw==",
-  "url" : "https://github.com/kuanyliu/mac-apps/releases/download/menu-stats-1.4/Menu-Stats.zip",
-  "version" : "1.4"
+  "build" : 5,
+  "sha256" : "d68ec19982a96ac2c439c3f6c8bb4f2f9b1c8d526f7dea7b3d2434b501b6ab1b",
+  "signature" : "vk2l6L34lzw2nOzW4QZep2sr217rmLkyr0/g/qA8AZcC9O2WI2Z/eCtiHcq9/f1byZ8ZuPVtouwwNY0x3XfvCw==",
+  "url" : "https://github.com/kuanyliu/mac-apps/releases/download/menu-stats-1.5/Menu-Stats.zip",
+  "version" : "1.5"
 }
